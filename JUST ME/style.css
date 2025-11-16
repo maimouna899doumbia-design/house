@@ -1,0 +1,337 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+header{
+    padding: 10px 15px;
+    background: #fff;
+}
+
+.navbar{
+    max-width: 2000px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar ul{
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 10rem;
+    margin-left: 40px;
+}
+
+.navbar ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 1.2rem;
+    font-weight: 500;
+    line-height: 2;
+    letter-spacing: 1px;
+    transition: 0.3 ease;
+}
+
+.navbar ul li a:hover{
+    color: #ffbe0b;
+}
+
+ .btn {
+      text-decoration: none;
+      color: black;
+      font-size: 1.1rem;
+      margin-right: 10px;
+      padding: 10px 20px;
+      background: #ffbe0b;
+      border: 10px;
+      border-radius: 10px 20px;
+      transition: 0.3s ease;
+}
+
+.nav-btn .btn:hover{
+    background: #ee9b00;
+}
+
+.hero-content{
+    background: url(hero.jpg);
+    background-size: cover;
+    width: 100%;
+    height: 90vh;
+    background-position: center center;
+    background-repeat: no-repeat;
+    display: flex;
+    object-fit: cover;
+    align-items: center;
+    flex-direction: column;
+    color: #fff;
+    gap: 20px;
+}
+
+.hero-content h1{
+    margin-top: 50px;
+    font-size: 50px;
+    font-weight: 600;
+    letter-spacing: 15px;
+    font-family: "Poopins", sans-serif;
+    
+}
+
+.hero-content h1 span{
+    color: #ffbe0b;
+}
+
+.hero-content p{
+    font-size: 1.5rem;
+    font-weight: 300;
+    margin-top: 2rem;
+    text-align: center;
+    transition: 0.3s ease;
+    
+}
+ .hero-btn{
+    text-decoration: none;
+      color: black;
+      font-size: 1.1rem;
+      margin-right: 10px;
+      padding: 10px 20px;
+      background: #ffbe0b;
+      border: 10px;
+      border-radius: 10px 20px;
+      transition: 0.3s ease;
+      cursor: pointer;
+ }
+
+ .hero-btn:hover{
+    background: #fff;
+ }
+.houses{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+i {
+  color: white;
+  font-size: 30px;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #ee9b00;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+i:hover{
+    background: #ffbe0b;
+}
+
+.houses{
+    margin-top: 20px;
+}
+
+.houses-grid{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin-left:  40px;
+    margin-right: 40px;
+
+    
+    
+    
+}
+
+.houses-card{
+    border-radius: 20px 20px;
+    background: #fff;
+    padding: 10px 20px;
+    justify-content: center;
+    align-items: center;
+    object-fit: cover;
+    border-radius: 30px;
+    box-shadow: 30px;
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+
+
+
+
+}
+.houses-card img{
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 200px;
+    display: block;
+    margin: 0 auto;
+
+}
+
+.houses-card h3{
+    margin-top: 1.2rem;
+}
+ .houses-card button{
+    text-decoration: none;
+      color: black;
+      font-size: 1.1rem;
+      margin-left: 250px;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #ee9b00;
+      border: 10px;
+      border-radius: 10px 20px;
+      transition: 0.3s ease;
+      cursor: pointer;
+  }
+
+
+.houses-card button:hover{
+    background: #ffbe0b;
+}
+
+.about-us{
+    display: flex;
+    margin: 100px;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.text{
+    line-height: 30px;
+    font-size: 16px;
+    
+
+}
+.text h4{
+    font-size: 20px;
+    color: #ee9b00;
+    margin-top: 50px;
+    line-height: 3rem;
+}
+
+.p1{
+    line-height: 30px;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.p2{
+    line-height: 30px;
+    font-size: 16px;
+    margin-top: 50px;
+}
+
+.photo{
+    width: 500px;
+    height: 500px;
+    background: none;
+}
+
+
+footer{
+    background: #ffbe0b;
+    color: #fff;
+    padding: 40px 0;
+    text-align: center;
+}
+
+footer h3{
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+
+footer p{
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+
+footer ul{
+    list-style: none;
+    padding: 0;
+}
+
+
+footer ul li{
+    display: inline-block;
+    margin: 0 10px;
+}
+
+
+footer ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer ul li a:hover {
+  color: #00bcd4;
+}
+ footer .copyright{
+    margin-top: 15px;
+    font-size: 13px;
+    color: #aaa;
+ }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
